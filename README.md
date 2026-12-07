@@ -39,11 +39,11 @@ Client work is private, so there are no public repos. Here is what each one solv
 
 | The problem | What I built | Proof |
 | :--- | :--- | :--- |
-| 🩺 Doctor visits end and the follow-up slips | An AI that records and transcribes the visit, then schedules appointments, fetches case history and suggests next steps. Multilingual. | **Pharma** |
-| 📦 Promo decisions are too many to make by hand | Trade promotion platform with simulation workflows and LLM-assisted scenario comparison, on 6 FastAPI microservices. | **10,000+** SKU decisions |
-| 🗂️ Teams cannot tell which data to trust | Data product marketplace with onboarding flows, lineage mapping and coverage heat-maps. | **1,500+** assets, **500+** stewards |
-| ⚡ A client needed a GenAI chatbot fast | Real-time chatbot over WebSockets: natural language to SQL, charts and FAQ. Reused across 5+ AI initiatives. | **72 hrs** to production |
-| 📊 Getting a chart needs an analyst | Analytics chatbot streaming answers over SSE, with live charts from plain-language questions. | **5,000+** users |
+| 🩺 Doctor visits end and the follow-up slips | An AI that records and transcribes the visit, then schedules appointments, fetches case history and suggests next steps. Multilingual. | <img src="https://raw.githubusercontent.com/Param3504/Param3504/main/assets/proof-pharma.svg" width="170" alt="proof-pharma" /> |
+| 📦 Promo decisions are too many to make by hand | Trade promotion platform with simulation workflows and LLM-assisted scenario comparison, on 6 FastAPI microservices. | <img src="https://raw.githubusercontent.com/Param3504/Param3504/main/assets/proof-promo.svg" width="170" alt="proof-promo" /> |
+| 🗂️ Teams cannot tell which data to trust | Data product marketplace with onboarding flows, lineage mapping and coverage heat-maps. | <img src="https://raw.githubusercontent.com/Param3504/Param3504/main/assets/proof-hub.svg" width="170" alt="proof-hub" /> |
+| ⚡ A client needed a GenAI chatbot fast | Real-time chatbot over WebSockets: natural language to SQL, charts and FAQ. Reused across 5+ AI initiatives. | <img src="https://raw.githubusercontent.com/Param3504/Param3504/main/assets/proof-chatbot.svg" width="170" alt="proof-chatbot" /> |
+| 📊 Getting a chart needs an analyst | Analytics chatbot streaming answers over SSE, with live charts from plain-language questions. | <img src="https://raw.githubusercontent.com/Param3504/Param3504/main/assets/proof-analytics.svg" width="170" alt="proof-analytics" /> |
 
 ### What I build on my own
 
