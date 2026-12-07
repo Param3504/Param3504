@@ -19,22 +19,22 @@
 
 ### About me
 
-I am a Generative AI Engineer at **Sigmoid Analytics** in Bengaluru. For two years I have built and shipped GenAI chatbots, AI agents, RAG systems and enterprise copilots for Fortune 500 clients including Pfizer, Reckitt, Kenvue and Compass, serving 10,000+ users. I like taking an unclear client brief all the way to a live product: scoping, prompt and dialogue design, integrations, and monitoring after launch.
+I am a Generative AI Engineer at **Sigmoid Analytics** in Bengaluru. For two years I have built and shipped GenAI chatbots, AI agents, RAG systems and enterprise copilots for Fortune 500 clients in pharma and consumer goods, serving 10,000+ users. I like taking an unclear client brief all the way to a live product: scoping, prompt and dialogue design, integrations, and monitoring after launch.
 
 - Named among the top 80 of 1,500+ employees at Sigmoid in my first year.
 - Took an enterprise AI assistant from concept to production in 72 hours. The architecture was reused across 5+ AI initiatives.
-- Red-teamed and evaluated frontier LLMs across 10+ production codebases before release (Mercor contract, 2026).
+- Red-teamed and evaluated frontier LLMs across 10+ production codebases before release (contract work, 2026).
 - B.Tech in Computer Science, IIIT Vadodara. MCA (online) at Manipal University Jaipur, in progress.
 
 ### Things I have built
 
 | Project | What it does |
 | --- | --- |
-| **Pfizer HCP Assistant** | Agentic clinical chatbot that records doctor-patient conversations, then schedules appointments, fetches case history and suggests next steps. Multilingual. |
-| **Trade Promo Optimiser (Kenvue)** | Trade promotion platform automating 10,000+ SKU-level decisions with simulation workflows and LLM-assisted scenario comparison, on 6 FastAPI microservices. |
-| **Data Product Marketplace (Kenvue)** | Hub for 1,500+ certified data assets with lineage mapping and coverage heat-maps, used by 500+ data stewards. |
-| **Atlas Companion (Reckitt)** | GenAI chatbot built in 72 hours with WebSocket streaming and multimodal answers (natural language to SQL, charts, FAQ). |
-| **Compass Data Companion** | Analytics chatbot streaming over SSE to 5,000+ users, with natural-language data exploration and live charts. |
+| **Agentic clinical chatbot (pharma)** | Records and transcribes doctor-patient conversations, then schedules appointments, fetches case history and suggests next steps. Multilingual. |
+| **Trade promotion optimisation platform (consumer goods)** | Automates 10,000+ SKU-level decisions with simulation workflows and LLM-assisted scenario comparison, on 6 FastAPI microservices. |
+| **Data product marketplace (consumer goods)** | Hub for 1,500+ certified data assets with lineage mapping and coverage heat-maps, used by 500+ data stewards. |
+| **Enterprise GenAI chatbot** | Built in 72 hours with WebSocket streaming and multimodal answers (natural language to SQL, charts, FAQ). The architecture is reused across 5+ initiatives. |
+| **Analytics chatbot** | Streams answers over SSE to 5,000+ users, with natural-language data exploration and live charts. |
 | [**Nifty Signal Lab**](https://github.com/Param3504/nifty-signal-lab) | My own research tool for Nifty: Angel One data, walk-forward tested strategies and a LightGBM model with real trading costs. So far nothing beats buy and hold, and the app says so. |
 
 Client work is private, so there are no public repos for the first five.
@@ -54,18 +54,13 @@ Client work is private, so there are no public repos for the first five.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Param3504&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2dd4bf&icon_color=2dd4bf" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Param3504&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2dd4bf" alt="top languages" />
-
 <img src="https://streak-stats.demolab.com?user=Param3504&theme=tokyonight&hide_border=true&background=0d1117&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf" alt="streak" />
 
-</div>
+<img height="180" src="https://raw.githubusercontent.com/Param3504/Param3504/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="profile details" />
+<img height="180" src="https://raw.githubusercontent.com/Param3504/Param3504/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="most used languages" />
 
-### Contribution graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Param3504&bg_color=0d1117&color=2dd4bf&line=2dd4bf&point=ffffff&area=true&hide_border=true" alt="activity graph" />
+<img height="180" src="https://raw.githubusercontent.com/Param3504/Param3504/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="stats" />
+<img height="180" src="https://raw.githubusercontent.com/Param3504/Param3504/main/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="productive time" />
 
 </div>
 
