@@ -7,8 +7,9 @@
 </a>
 
 <p>
-  <a href="https://www.linkedin.com/in/param-prajapati-714424267/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://param3504.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-134e4a?style=for-the-badge&logo=githubpages&logoColor=2dd4bf" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/param-prajapati-714424267/"><img src="https://raw.githubusercontent.com/Param3504/Param3504/main/assets/btn-linkedin.svg" height="48" alt="Connect on LinkedIn" /></a>
+  &nbsp;
+  <a href="https://param3504.github.io/Portfolio/"><img src="https://raw.githubusercontent.com/Param3504/Param3504/main/assets/btn-portfolio.svg" height="48" alt="View my Portfolio" /></a>
 </p>
 
 ![Profile views](https://komarev.com/ghpvc/?username=Param3504&color=2dd4bf&style=flat-square&label=PROFILE+VIEWS)
