@@ -27,7 +27,9 @@ I am a Generative AI Engineer at **Sigmoid Analytics** in Bengaluru. For two yea
 - Red-teamed and evaluated frontier LLMs across 10+ production codebases before release (contract work, 2026).
 - B.Tech in Computer Science, IIIT Vadodara. MCA (online) at Manipal University Jaipur, in progress.
 
-### Things I have built
+### Projects at work (Sigmoid Analytics)
+
+Client work is private, so there are no public repos for these.
 
 | Project | What it does |
 | --- | --- |
@@ -36,9 +38,14 @@ I am a Generative AI Engineer at **Sigmoid Analytics** in Bengaluru. For two yea
 | **Data product marketplace (consumer goods)** | Hub for 1,500+ certified data assets with lineage mapping and coverage heat-maps, used by 500+ data stewards. |
 | **Enterprise GenAI chatbot** | Built in 72 hours with WebSocket streaming and multimodal answers (natural language to SQL, charts, FAQ). The architecture is reused across 5+ initiatives. |
 | **Analytics chatbot** | Streams answers over SSE to 5,000+ users, with natural-language data exploration and live charts. |
-| [**Nifty Signal Lab**](https://github.com/Param3504/nifty-signal-lab) | My own research tool for Nifty: Angel One data, walk-forward tested strategies and a LightGBM model with real trading costs. So far nothing beats buy and hold, and the app says so. |
 
-Client work is private, so there are no public repos for the first five.
+### My own projects (open source on GitHub)
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Nifty Signal Lab**](https://github.com/Param3504/nifty-signal-lab) | Research tool for Nifty. Pulls candles from Angel One, tests strategies and a LightGBM model with walk-forward validation and real trading costs. So far nothing beats buy and hold, and the app says so. | Python, FastAPI, React, LightGBM |
+| [**Concentrate**](https://github.com/Param3504/Concentrate) | Android focus mode. Pick the apps that stay online and cut the network for the rest, using `VpnService`, no root needed. Early stage. | Kotlin |
+| [**Portfolio**](https://github.com/Param3504/Portfolio) | My personal site, built from my resume and project work. [Live here](https://param3504.github.io/Portfolio/). | React, TypeScript, Vite |
 
 ### Tech stack
 
