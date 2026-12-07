@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120"><rect x="2" y="2" width="213" height="116" rx="14" fill="#0f1a21" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="2"/>
+<text x="108" y="60" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#5eead4">72 hrs</text>
+<text x="108" y="90" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#9fb3b0">concept to production</text>
+<rect x="227" y="2" width="213" height="116" rx="14" fill="#0f1a21" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="2"/>
+<text x="333" y="60" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#5eead4">10,000+</text>
+<text x="333" y="90" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#9fb3b0">enterprise users served</text>
+<rect x="452" y="2" width="213" height="116" rx="14" fill="#0f1a21" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="2"/>
+<text x="558" y="60" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#5eead4">1,500+</text>
+<text x="558" y="90" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#9fb3b0">data assets in one hub</text>
+<rect x="677" y="2" width="213" height="116" rx="14" fill="#0f1a21" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="2"/>
+<text x="783" y="60" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#5eead4">10+</text>
+<text x="783" y="90" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#9fb3b0">codebases red-teamed</text>
+</svg>

@@ -27,25 +27,76 @@ I am a Generative AI Engineer at **Sigmoid Analytics** in Bengaluru. For two yea
 - Red-teamed and evaluated frontier LLMs across 10+ production codebases before release (contract work, 2026).
 - B.Tech in Computer Science, IIIT Vadodara. MCA (online) at Manipal University Jaipur, in progress.
 
-### Projects at work (Sigmoid Analytics)
+### The short version
 
-Client work is private, so there are no public repos for these.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Param3504/Param3504/main/assets/highlights.svg" width="100%" alt="72 hours concept to production, 10,000+ enterprise users, 1,500+ data assets, 10+ codebases red-teamed" />
+</div>
 
-| Project | What it does |
-| --- | --- |
-| **Agentic clinical chatbot (pharma)** | Records and transcribes doctor-patient conversations, then schedules appointments, fetches case history and suggests next steps. Multilingual. |
-| **Trade promotion optimisation platform (consumer goods)** | Automates 10,000+ SKU-level decisions with simulation workflows and LLM-assisted scenario comparison, on 6 FastAPI microservices. |
-| **Data product marketplace (consumer goods)** | Hub for 1,500+ certified data assets with lineage mapping and coverage heat-maps, used by 500+ data stewards. |
-| **Enterprise GenAI chatbot** | Built in 72 hours with WebSocket streaming and multimodal answers (natural language to SQL, charts, FAQ). The architecture is reused across 5+ initiatives. |
-| **Analytics chatbot** | Streams answers over SSE to 5,000+ users, with natural-language data exploration and live charts. |
+### What I build at work
 
-### My own projects (open source on GitHub)
+Client work is private, so there are no public repos. Click a project to see what it does.
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**Nifty Signal Lab**](https://github.com/Param3504/nifty-signal-lab) | Research tool for Nifty. Pulls candles from Angel One, tests strategies and a LightGBM model with walk-forward validation and real trading costs. So far nothing beats buy and hold, and the app says so. | Python, FastAPI, React, LightGBM |
-| [**Concentrate**](https://github.com/Param3504/Concentrate) | Android focus mode. Pick the apps that stay online and cut the network for the rest, using `VpnService`, no root needed. Early stage. | Kotlin |
-| [**Portfolio**](https://github.com/Param3504/Portfolio) | My personal site, built from my resume and project work. [Live here](https://param3504.github.io/Portfolio/). | React, TypeScript, Vite |
+<details open>
+<summary><b>🩺 An AI that sits in on a doctor's visit and handles the follow-up</b> (pharma)</summary>
+<br />
+
+- Records and transcribes doctor-patient conversations.
+- Then acts on its own: schedules appointments, fetches case history and suggests next steps.
+- Multilingual, with structured doctor profiles and meeting prep.
+
+</details>
+
+<details>
+<summary><b>📦 Thousands of pricing decisions, simulated before they are made</b> (consumer goods)</summary>
+<br />
+
+- Trade promotion platform that automates 10,000+ SKU-level decisions.
+- Simulation workflows plus LLM-assisted comparison of scenarios.
+- Runs on 6 FastAPI microservices.
+
+</details>
+
+<details>
+<summary><b>🗂️ One hub for 1,500+ trusted data assets</b> (consumer goods)</summary>
+<br />
+
+- Data product marketplace with onboarding flows and lineage mapping.
+- Coverage heat-maps used by 500+ data stewards.
+
+</details>
+
+<details>
+<summary><b>⚡ A GenAI chatbot built in 72 hours</b></summary>
+<br />
+
+- Real-time streaming over WebSockets, with multimodal answers: natural language to SQL, charts and FAQ.
+- The same architecture was reused across 5+ AI initiatives.
+
+</details>
+
+<details>
+<summary><b>📊 Ask your data a question, get a chart back</b></summary>
+<br />
+
+- Analytics chatbot streaming answers over SSE to 5,000+ users.
+- Natural-language data exploration with live charts.
+
+</details>
+
+### What I build on my own
+
+<div align="center">
+<table>
+  <tr>
+    <td><a href="https://github.com/Param3504/nifty-signal-lab"><img src="https://raw.githubusercontent.com/Param3504/Param3504/main/assets/card-nifty.svg" width="300" alt="Nifty Signal Lab" /></a></td>
+    <td><a href="https://github.com/Param3504/Concentrate"><img src="https://raw.githubusercontent.com/Param3504/Param3504/main/assets/card-concentrate.svg" width="300" alt="Concentrate" /></a></td>
+    <td><a href="https://param3504.github.io/Portfolio/"><img src="https://raw.githubusercontent.com/Param3504/Param3504/main/assets/card-portfolio.svg" width="300" alt="Portfolio" /></a></td>
+  </tr>
+</table>
+</div>
+
+> Nifty Signal Lab reports results as they are. So far no strategy has beaten buy and hold after costs, and the app says so on screen.
 
 ### Tech stack
 
