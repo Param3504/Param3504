@@ -6,6 +6,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2DD4BF&center=true&vCenter=true&width=640&lines=Building+GenAI+products+at+Sigmoid+Analytics;React+%2B+TypeScript+on+the+front;FastAPI+%2B+Python+on+the+back;Exploring+ML+on+Indian+markets+(Nifty)" alt="Typing SVG" />
 </a>
 
+<p>
+  <a href="https://www.linkedin.com/in/param-prajapati-714424267/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://param3504.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-134e4a?style=for-the-badge&logo=githubpages&logoColor=2dd4bf" alt="Portfolio" /></a>
+</p>
+
 ![Profile views](https://komarev.com/ghpvc/?username=Param3504&color=2dd4bf&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
