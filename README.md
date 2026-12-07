@@ -35,54 +35,15 @@ I am a Generative AI Engineer at **Sigmoid Analytics** in Bengaluru. For two yea
 
 ### What I build at work
 
-Client work is private, so there are no public repos. Click a project to see what it does.
+Client work is private, so there are no public repos. Here is what each one solved.
 
-<details open>
-<summary><b>🩺 An AI that sits in on a doctor's visit and handles the follow-up</b> (pharma)</summary>
-<br />
-
-- Records and transcribes doctor-patient conversations.
-- Then acts on its own: schedules appointments, fetches case history and suggests next steps.
-- Multilingual, with structured doctor profiles and meeting prep.
-
-</details>
-
-<details>
-<summary><b>📦 Thousands of pricing decisions, simulated before they are made</b> (consumer goods)</summary>
-<br />
-
-- Trade promotion platform that automates 10,000+ SKU-level decisions.
-- Simulation workflows plus LLM-assisted comparison of scenarios.
-- Runs on 6 FastAPI microservices.
-
-</details>
-
-<details>
-<summary><b>🗂️ One hub for 1,500+ trusted data assets</b> (consumer goods)</summary>
-<br />
-
-- Data product marketplace with onboarding flows and lineage mapping.
-- Coverage heat-maps used by 500+ data stewards.
-
-</details>
-
-<details>
-<summary><b>⚡ A GenAI chatbot built in 72 hours</b></summary>
-<br />
-
-- Real-time streaming over WebSockets, with multimodal answers: natural language to SQL, charts and FAQ.
-- The same architecture was reused across 5+ AI initiatives.
-
-</details>
-
-<details>
-<summary><b>📊 Ask your data a question, get a chart back</b></summary>
-<br />
-
-- Analytics chatbot streaming answers over SSE to 5,000+ users.
-- Natural-language data exploration with live charts.
-
-</details>
+| The problem | What I built | Proof |
+| :--- | :--- | :--- |
+| 🩺 Doctor visits end and the follow-up slips | An AI that records and transcribes the visit, then schedules appointments, fetches case history and suggests next steps. Multilingual. | **Pharma** |
+| 📦 Promo decisions are too many to make by hand | Trade promotion platform with simulation workflows and LLM-assisted scenario comparison, on 6 FastAPI microservices. | **10,000+** SKU decisions |
+| 🗂️ Teams cannot tell which data to trust | Data product marketplace with onboarding flows, lineage mapping and coverage heat-maps. | **1,500+** assets, **500+** stewards |
+| ⚡ A client needed a GenAI chatbot fast | Real-time chatbot over WebSockets: natural language to SQL, charts and FAQ. Reused across 5+ AI initiatives. | **72 hrs** to production |
+| 📊 Getting a chart needs an analyst | Analytics chatbot streaming answers over SSE, with live charts from plain-language questions. | **5,000+** users |
 
 ### What I build on my own
 
