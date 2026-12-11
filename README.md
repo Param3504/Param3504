@@ -59,7 +59,7 @@ Client work is private, so there are no public repos. Here is what each one solv
 
 > Nifty Signal Lab reports results as they are. So far no strategy has beaten buy and hold after costs, and the app says so on screen.
 
-Currently building: [OdoSense](https://github.com/Param3504/Odosense), mileage intelligence for cab owners that checks odometer readings against GPS trips, now with daily distance reconciliation. In Nifty Signal Lab, a data-quality check on the candles.
+Currently building: [OdoSense](https://github.com/Param3504/Odosense), mileage intelligence for cab owners that checks odometer readings against GPS trips, now with energy windows that check fuel, gas or charge use against the distance driven. In Nifty Signal Lab, an annualised Sharpe ratio in the backtest metrics.
 
 ### Tech stack
 
