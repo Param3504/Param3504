@@ -59,7 +59,7 @@ Client work is private, so there are no public repos. Here is what each one solv
 
 > Nifty Signal Lab reports results as they are. So far no strategy has beaten buy and hold after costs, and the app says so on screen.
 
-Currently building: [OdoSense](https://github.com/Param3504/Odosense), mileage intelligence for cab owners that checks odometer readings against GPS trips, now with registration matching that holds near matches for the owner, short energy windows with rounding and charge level uncertainty for EVs, and an owner report screen showing a headline, per-flag evidence and the watch list. In Nifty Signal Lab, max consecutive losses alongside market exposure percentage, the Sharpe, Sortino and Calmar ratios and max drawdown duration in the backtest metrics.
+Currently building: [OdoSense](https://github.com/Param3504/Odosense), mileage intelligence for cab owners that checks odometer readings against GPS trips, now with sequential plates held only against stored cars, a stale feed notice, learning cars and energy price estimates, on top of registration matching and short energy windows for EVs. In Nifty Signal Lab, payoff ratio alongside max consecutive losses, market exposure percentage, the Sharpe, Sortino and Calmar ratios and max drawdown duration in the backtest metrics.
 
 ### Tech stack
 
