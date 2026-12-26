@@ -59,7 +59,7 @@ Client work is private, so there are no public repos. Here is what each one solv
 
 > Nifty Signal Lab reports results as they are. So far no strategy has beaten buy and hold after costs, and the app says so on screen.
 
-Currently building: [OdoSense](https://github.com/Param3504/Odosense), mileage intelligence for cab owners that checks odometer readings against GPS trips, now with edits to car facts logged with before and after values, uploads read in one plain number shape with any other shape refused, a new registration for the same car recorded with its history kept, and a note when a paid-only car's empty running is far above the owner's other paid-only cars. In Nifty Signal Lab, the data quality check now flags zero-range candles, extreme intraday ranges, stuck closes repeated for five or more days and missing price and volume values, on top of tips that ignore the day's forming candle until 15:45 IST and a look-ahead invariance test for backtest equity.
+Currently building: [OdoSense](https://github.com/Param3504/Odosense), mileage intelligence for cab owners that checks odometer readings against GPS trips, now with fleet and source decisions shown, settings changes and corrections logged with notes in one transaction, edits to car facts logged with before and after values, and a note when a paid-only car's empty running is far above the owner's other paid-only cars. In Nifty Signal Lab, the data quality check now flags candles dated in the future, zero-range candles, extreme intraday ranges, stuck closes repeated for five or more days and missing price and volume values, on top of tips that ignore the day's forming candle until 15:45 IST and a look-ahead invariance test for backtest equity.
 
 ### Tech stack
 
